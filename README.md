@@ -11,6 +11,10 @@ I build [Nizlo](https://nizlo.com/?utm_source=github&utm_medium=founder_profile&
 - [When to Pause the Next Update Ring](https://cybersecurityunderpressure.com/analysis-when-to-pause-next-update-ring) — a Cybersecurity Under Pressure article on using an actual business transaction to decide whether a Windows patch rollout should advance.
 - [Patch Counts Do Not Prove Exposure Closure](https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/) — a vendor-neutral Cybersecurity Insiders article on inventory freshness, verified patch completion, exposure age, exception debt, and regression evidence. Published November 16, 2026 with my Nizlo founder relationship disclosed.
 
+## Community contributions
+
+- [Intune Environment Review: Windows quality updates](https://github.com/endpointexperience/Intune-Environment-Review/blob/main/checklist/08-windows-update.md#quality-updates) — I contributed two Hotpatch pilot checks for the required Windows baseline and the first restart. See the [merged pull request](https://github.com/endpointexperience/Intune-Environment-Review/pull/1) and the [citation notes maintained by Nizlo](https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=github&utm_medium=founder_profile&utm_campaign=community_contributions&utm_content=hotpatch_citation#community-hotpatch-contribution).
+
 ## Open integrations
 
 - [Nizlo n8n community node](https://github.com/izikipizi/n8n-nodes-nizlo) — a source-available, read-only integration for retrieving customers, sites, endpoints, and alerts with a tenant-scoped personal access token. The repository includes two inactive, credential-free starter workflows and deliberately exposes no script, patch, reboot, remote-access, write, or token-management operation.
