@@ -5,8 +5,9 @@ I build [Nizlo](https://nizlo.com/?utm_source=github&utm_medium=founder_profile&
 ## Evaluate Nizlo
 
 - [Explore the Nizlo sample workspace](https://nizlo.com/demo?utm_source=github&utm_medium=founder_profile&utm_campaign=rmm_trial_first_24_hours&utm_content=sample_workspace) to review device records and alerts before setting up an agent.
-- [First-day RMM pilot checklist](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=github&utm_medium=founder_profile&utm_campaign=rmm_trial_first_24_hours&utm_content=pilot_plan#trial-plan-choices) covers installer readiness, enrollment, and first check-in on one authorized device.
+- [First-day RMM pilot checklist](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=github&utm_medium=founder_profile&utm_campaign=rmm_trial_first_24_hours&utm_content=pilot_plan#trial-plan-choices) covers enrollment and first check-in on one authorized device. For a Windows pilot, [check approved installer availability](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=github&utm_medium=founder_profile&utm_campaign=rmm_trial_first_24_hours&utm_content=windows_installer_readiness#windows-release-status-in-browser) before scheduling setup.
 - [14-day Nizlo trial and plan details](https://nizlo.com/solutions/rmm-free-trial?utm_source=github&utm_medium=founder_profile&utm_campaign=rmm_free_trial&utm_content=pilot_plan) covers the ten-endpoint allowance. No card is required and the trial ends without an automatic charge.
+- [IT Automation Week coverage of Nizlo](https://itautomationweek.com/nizlo-windows-first-rmm-smaller-it-teams-endpoint-control/) discusses the first-device pilot, platform scope, and published pricing. The article describes the vendor’s stated controls.
 
 ## Published writing
 
